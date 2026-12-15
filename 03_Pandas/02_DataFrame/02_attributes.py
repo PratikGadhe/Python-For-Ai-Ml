@@ -29,3 +29,9 @@ print(df.shape)
 
 # 9.df.empty
 print(df.empty)
+
+# 10. df.info
+print(df.info)
+
+#11. df.describe
+print(df.describe)

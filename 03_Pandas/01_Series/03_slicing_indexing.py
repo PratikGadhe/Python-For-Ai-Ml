@@ -10,7 +10,7 @@ print(s1[-3:]) #last 3 elements
 print(s1[::-1]) #reverse elements
 
 # methods to. access elements
-# 1. iloc[<start>:<stop>]
+# 1. iloc[<start>:<stop>:<step>]
 print(s1.iloc[:]) # all elements
 print(s1.iloc[:3]) #top 3 elements
 print(s1.iloc[-3:]) #last 3 elements

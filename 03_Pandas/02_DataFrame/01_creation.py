@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 
 # 1. dataframe using nested list (list of list)
-d1 = pd.DataFrame([['shreya',20],['rakshit',22],['srijan',18]])
+d1 = pd.DataFrame([['shreya',20],['rakshit',22],['srijan',18],['pratik',22]])
 print(d1) 
 # no. of list == row and no. of elements in single list == columns
 
@@ -39,5 +39,5 @@ print(d6)
 array = np.array([[1,2,3],
                   [3,4,5],
                   [6,7,8]])
-d7 = pd.DataFrame(array)
+d7 = pd.DataFrame(array,index = ['a','b','c'],columns= ['a','b','c'])
 print(d7)

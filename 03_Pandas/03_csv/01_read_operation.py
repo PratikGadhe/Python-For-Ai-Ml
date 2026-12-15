@@ -2,7 +2,7 @@
 import pandas as pd
 import numpy as np
 # 1.reading csv file into pandas
-df = pd.read_csv("/Users/pratikvilasgadhe/Desktop/Programming/AI:ML/03_Pandas/03_csv/employee.csv")
+df = pd.read_csv("/Users/pratikvilasgadhe/Desktop/Programming/AI_ML/03_Pandas/03_csv/employee.csv")
 print(df)
 
 # 2. use specific columns

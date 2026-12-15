@@ -16,3 +16,6 @@ print(s1.hasnans)
 
 # 5. s1.empty
 print(s1.empty)
+
+# 6. s1.shape
+print(s1.shape)
