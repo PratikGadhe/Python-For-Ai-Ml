@@ -11,7 +11,7 @@ arr_2d = np.array([[6,3],
                    [4,7],
                    [5,5]])
 # a.Sorting By column (axis = 0) (top to bottom scanning)
-print("Sorting by column (top to bottom) : ",np.sort(arr_2d,axis = 0))
+print("Sorting by column (top to bottom) : \n",np.sort(arr_2d,axis = 0))
 
 # b.Sorting By row (axis = 1) (left to right scanning)
 print("Sorting by row (left to right) : ",np.sort(arr_2d,axis = 1))

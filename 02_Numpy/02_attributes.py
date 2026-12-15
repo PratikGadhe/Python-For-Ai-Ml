@@ -14,8 +14,9 @@ print("dimension : ",array.ndim)
 print("transpose : ",array.T)
 # 6. reshaping the array 
 arr = np.arange(12)
+print(arr.ndim)
 # converting 1d array into 2d using .reshape() method
-reshaped = arr.reshape((3,4))
+reshaped = arr.reshape((3,4,1))
 print("Reshaped array : \n",reshaped)
 print("original array : ",arr)
 print(reshaped.ndim)
