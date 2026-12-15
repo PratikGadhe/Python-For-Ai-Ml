@@ -29,7 +29,8 @@ print(set3.pop())
 
 set3={1,2,3}
 set4={2,3,4,5}
-print(set3.union(set4))
+set_new = set3.union(set4)
+print(set_new)
 
 #6. set1.interesect(set2) 
 

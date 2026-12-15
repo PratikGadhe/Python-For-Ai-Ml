@@ -34,4 +34,4 @@ print(name1[0:20])#ending index is out of range but still working
 
 a="apple"
 print(a[-3:-1]) #2:4 -> 5-3=2 : 5-1=4
-print(a[6:-1])
+print(a[0:-1])

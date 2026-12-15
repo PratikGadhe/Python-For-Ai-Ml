@@ -2,7 +2,7 @@
 
 def show(n):
     if(n==15):
-        return
+        return 
     print(n)
     show(n+1)
 

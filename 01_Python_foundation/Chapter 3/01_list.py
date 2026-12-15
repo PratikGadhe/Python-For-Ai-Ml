@@ -23,5 +23,5 @@ l2 = [4,5,6]
 print(l1+l2)
 l1[0]=0
 print(l1)
-l1.insert(0,1)
+l1.insert(5,1)
 print(l1)

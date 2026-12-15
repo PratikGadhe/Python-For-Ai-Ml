@@ -18,5 +18,6 @@ print(dict)
 dict1={
 
 }
+print(type(dict1))
 dict1["middle_name"]="vilas"
 print(dict1)
